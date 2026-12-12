@@ -19,7 +19,8 @@ DINATICKET_EVENTS = {
     "ar": "https://www.dinaticket.com/es/provider/20073/event/4919204",
     "nvd": "https://www.dinaticket.com/es/provider/20845/event/4955854",
     "am": " https://www.dinaticket.com/es/provider/20073/event/4930833",
-   "fyc": " https://www.dinaticket.com/es/provider/20073/event/4949976" 
+   "fyc": " https://www.dinaticket.com/es/provider/20073/event/4949976",
+   "fyc": " https://www.dinaticket.com/es/provider/20073/event/4940326"
 }
 
 UA = {
